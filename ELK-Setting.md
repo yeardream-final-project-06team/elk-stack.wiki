@@ -57,4 +57,8 @@ docker info
 
 # start elk stack
 
-git clone 후에 make
+```
+git clone ~~
+
+make
+```
